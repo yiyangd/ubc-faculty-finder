@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UBC 华语背景公开线索教师索引</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">UBC public faculty signal index</p>
+        <h1>UBC 华语背景公开线索教师索引</h1>
+        <p class="lede">
+          汇总 UBC 官方页面与公开教师主页中出现中文名、中文拼音名、中国大陆/香港/台湾经历、华语研究方向或课程等线索的教师信息。
+        </p>
+      </div>
+      <div class="notice">
+        <strong>数据说明</strong>
+        <span>这不是族裔、国籍或身份认证；只是面向学生选专业、找课程和了解导师方向的公开资料索引。</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="toolbar" aria-label="Search and filters">
+        <label class="search">
+          <span>搜索</span>
+          <input id="searchInput" type="search" placeholder="姓名、方向、课程、学院、部门">
+        </label>
+
+        <div class="filters">
+          <label>
+            <span>Faculty / School</span>
+            <select id="facultyFilter"></select>
+          </label>
+          <label>
+            <span>Department / Discipline</span>
+            <select id="departmentFilter"></select>
+          </label>
+          <label>
+            <span>Title / Rank</span>
+            <select id="rankFilter"></select>
+          </label>
+          <label>
+            <span>状态</span>
+            <select id="statusFilter"></select>
+          </label>
+        </div>
+      </section>
+
+      <section class="stats" id="stats" aria-label="Statistics"></section>
+
+      <section class="result-head">
+        <div>
+          <h2>教师卡片</h2>
+          <p id="resultCount"></p>
+        </div>
+        <button id="resetButton" type="button">清除筛选</button>
+      </section>
+
+      <section class="cards" id="cards" aria-live="polite"></section>
+
+      <section class="coverage-section" id="coverageSection">
+        <div class="section-heading">
+          <h2>Department Coverage</h2>
+          <p>记录本轮已经检索、部分检索、尚未检索或页面结构不利于自动维护的学院/部门。</p>
+        </div>
+        <div class="coverage-grid" id="coverageGrid"></div>
+      </section>
+
+      <section class="method">
+        <h2>数据说明</h2>
+        <p>
+          收录依据只使用公开网页。<strong>public-signal</strong> 表示页面有较明确的公开线索，例如中文名、中文教育经历、华语研究/课程、中文采访语言或中国/香港/台湾相关履历；
+          <strong>candidate</strong> 表示有较强但仍需人工复核的公开线索；
+          <strong>review</strong> 表示目前主要是姓名或目录线索，不能推断身份。
+        </p>
+        <p>
+          首版重点是准确、可维护、有来源，而不是追求数量。后续新增记录时，请保留 source URL、basis 和 lastChecked。
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span id="lastUpdated"></span>
+      <a href="data/faculty.json">查看 JSON 数据</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

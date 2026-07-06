@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img" aria-label="Abstract campus directory map">
+  <rect width="1600" height="700" fill="#002145"/>
+  <g opacity=".42">
+    <path d="M0 522 C214 462 309 526 512 462 C742 389 858 443 1044 344 C1240 239 1418 296 1600 221 L1600 700 L0 700 Z" fill="#0055b8"/>
+    <path d="M0 640 C220 584 394 621 604 555 C845 480 970 518 1194 422 C1376 344 1497 352 1600 315 L1600 700 L0 700 Z" fill="#007c89"/>
+  </g>
+  <g fill="none" stroke="#d9e7f6" stroke-width="2" opacity=".38">
+    <path d="M96 104 H512 V212 H886 V134 H1320"/>
+    <path d="M182 310 H438 V398 H756 V318 H1062 V404 H1458"/>
+    <path d="M84 510 H370 V462 H684 V552 H988 V488 H1390"/>
+    <path d="M250 96 V602"/>
+    <path d="M594 142 V594"/>
+    <path d="M1018 128 V590"/>
+    <path d="M1336 104 V548"/>
+  </g>
+  <g>
+    <circle cx="250" cy="104" r="10" fill="#f2c94c"/>
+    <circle cx="594" cy="462" r="10" fill="#f2c94c"/>
+    <circle cx="1018" cy="318" r="10" fill="#f2c94c"/>
+    <circle cx="1336" cy="548" r="10" fill="#f2c94c"/>
+    <circle cx="756" cy="398" r="8" fill="#ffffff"/>
+    <circle cx="438" cy="310" r="8" fill="#ffffff"/>
+    <circle cx="1194" cy="422" r="8" fill="#ffffff"/>
+  </g>
+</svg>
